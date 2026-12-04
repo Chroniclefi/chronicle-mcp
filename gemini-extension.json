@@ -1,0 +1,10 @@
+{
+  "name": "chronicle",
+  "version": "1.0.0",
+  "description": "Verified software and AI model prices: plans, price history, comparisons and alternatives.",
+  "mcpServers": {
+    "chronicle": {
+      "httpUrl": "https://connect.chronicle.fi/mcp"
+    }
+  }
+}
