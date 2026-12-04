@@ -1,0 +1,26 @@
+{
+  "name": "chronicle",
+  "owner": {
+    "name": "Chronicle",
+    "url": "https://chronicle.fi"
+  },
+  "metadata": {
+    "description": "Chronicle plugins for Claude Code"
+  },
+  "plugins": [
+    {
+      "name": "chronicle",
+      "source": "./plugins/chronicle",
+      "description": "Verified software and AI model prices in Claude Code: plans, price history, comparisons, alternatives and API token rates.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "keywords": [
+        "pricing",
+        "saas",
+        "ai",
+        "mcp",
+        "procurement"
+      ]
+    }
+  ]
+}
