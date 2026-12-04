@@ -3,9 +3,22 @@
   "name": "fi.chronicle/connect",
   "title": "Chronicle",
   "description": "Verified software and AI model prices: plans, price history, comparisons and alternatives.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://connect.chronicle.fi",
   "remotes": [
-    { "type": "streamable-http", "url": "https://connect.chronicle.fi/mcp" }
+    {
+      "type": "streamable-http",
+      "url": "https://connect.chronicle.fi/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/Chroniclefi/chronicle-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://chronicle.fi/favicon.svg",
+      "mimeType": "image/svg+xml"
+    }
   ]
 }
