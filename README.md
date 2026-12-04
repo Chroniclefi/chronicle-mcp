@@ -27,6 +27,11 @@ All tools are read-only.
 ### Claude
 Settings → Connectors → search **Chronicle** in the directory, or add a custom connector with the URL `https://connect.chronicle.fi/mcp`.
 
+### Gemini CLI
+```bash
+gemini extensions install https://github.com/Chroniclefi/chronicle-mcp
+```
+
 ### Cursor, Windsurf, VS Code and other clients
 ```json
 {
@@ -39,6 +44,12 @@ Settings → Connectors → search **Chronicle** in the directory, or add a cust
 ```
 
 ### Claude Code
+Install the plugin (MCP server + a pricing skill):
+```
+/plugin marketplace add Chroniclefi/chronicle-mcp
+/plugin install chronicle@chronicle
+```
+Or add only the MCP server:
 ```bash
 claude mcp add --transport http chronicle https://connect.chronicle.fi/mcp
 ```
