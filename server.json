@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "fi.chronicle/connect",
+  "title": "Chronicle",
+  "description": "Verified software and AI model prices: plans, price history, comparisons and alternatives.",
+  "version": "1.0.0",
+  "websiteUrl": "https://connect.chronicle.fi",
+  "remotes": [
+    { "type": "streamable-http", "url": "https://connect.chronicle.fi/mcp" }
+  ]
+}
